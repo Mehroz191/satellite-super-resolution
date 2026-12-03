@@ -97,5 +97,3 @@ To retrain the models, open `satellite_sr.ipynb` in Google Colab with a GPU runt
 Mehroz, Department of Electrical Engineering, University of Engineering and Technology, Peshawar
 
 - GitHub: [Mehroz191](https://github.com/Mehroz191)
-- LinkedIn: [linkedin.com/in/mehroz-khan-77341a167](https://www.linkedin.com/in/mehroz-khan-77341a167)
-- Email: mehrozkhan473@gmail.com
